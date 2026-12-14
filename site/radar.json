@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "last_attempt": null,
+  "last_success": null,
+  "items": [],
+  "health": [],
+  "sources": [
+    {
+      "name": "Cassazione · Sezioni Unite",
+      "url": "https://www.cortedicassazione.it/it/sezioni_unite_civile.page",
+      "mode": "cass",
+      "kind": "Legittimità",
+      "area": "",
+      "local": false,
+      "official": true
+    },
+    {
+      "name": "Cassazione · Prima sezione",
+      "url": "https://www.cortedicassazione.it/it/prima_sezione_civile.page",
+      "mode": "cass",
+      "kind": "Legittimità",
+      "area": "",
+      "local": false,
+      "official": true
+    },
+    {
+      "name": "Cassazione · Seconda sezione",
+      "url": "https://www.cortedicassazione.it/it/seconda_sezione_civile.page",
+      "mode": "cass",
+      "kind": "Legittimità",
+      "area": "",
+      "local": false,
+      "official": true
+    },
+    {
+      "name": "Cassazione · Terza sezione",
+      "url": "https://www.cortedicassazione.it/it/terza_sezione_civile.page",
+      "mode": "cass",
+      "kind": "Legittimità",
+      "area": "",
+      "local": false,
+      "official": true
+    },
+    {
+      "name": "Cassazione · Lavoro",
+      "url": "https://www.cortedicassazione.it/it/quarta_sezione_civile.page",
+      "mode": "cass",
+      "kind": "Legittimità",
+      "area": "Lavoro e previdenza",
+      "local": false,
+      "official": true
+    },
+    {
+      "name": "Cassazione · Massimario civile",
+      "url": "https://www.cortedicassazione.it/it/relazioni_documenti_civile.page",
+      "mode": "manual",
+      "kind": "Legittimità",
+      "area": "",
+      "local": false,
+      "official": true
+    },
+    {
+      "name": "Cassazione · SentenzeWeb",
+      "url": "https://www.cortedicassazione.it/it/altri_servizi.page",
+      "mode": "manual",
+      "kind": "Legittimità",
+      "area": "",
+      "local": false,
+      "official": true
+    },
+    {
+      "name": "Tribunale di Lecce",
+      "url": "https://tribunale-lecce.giustizia.it/it/normativa.page",
+      "mode": "manual",
+      "kind": "Merito",
+      "area": "",
+      "local": true,
+      "official": true
+    },
+    {
+      "name": "Corte d’appello di Lecce",
+      "url": "https://ca-lecce.giustizia.it/",
+      "mode": "manual",
+      "kind": "Merito",
+      "area": "",
+      "local": true,
+      "official": true
+    },
+    {
+      "name": "Ministero · Banca dati di merito",
+      "url": "https://bdp.giustizia.it/login",
+      "mode": "manual",
+      "kind": "Merito",
+      "area": "",
+      "local": false,
+      "official": true
+    },
+    {
+      "name": "Giurisprudenza delle imprese",
+      "url": "https://giurisprudenzadelleimprese.it/sentenze/",
+      "mode": "impresa",
+      "kind": "",
+      "area": "Societario e crisi",
+      "local": false,
+      "official": false
+    },
+    {
+      "name": "InExecutivis",
+      "url": "https://inexecutivis.it/giurisprudenza",
+      "mode": "editorial",
+      "kind": "",
+      "area": "Esecuzioni",
+      "local": false,
+      "official": false
+    },
+    {
+      "name": "IL CASO.it",
+      "url": "https://ilcaso.it/",
+      "mode": "editorial",
+      "kind": "",
+      "area": "",
+      "local": false,
+      "official": false
+    },
+    {
+      "name": "Diritto della Crisi",
+      "url": "https://dirittodellacrisi.it/",
+      "mode": "editorial",
+      "kind": "",
+      "area": "Societario e crisi",
+      "local": false,
+      "official": false
+    },
+    {
+      "name": "Diritto Bancario",
+      "url": "https://www.dirittobancario.it/",
+      "mode": "editorial",
+      "kind": "",
+      "area": "Bancario",
+      "local": false,
+      "official": false
+    },
+    {
+      "name": "Osservatorio nazionale diritto di famiglia",
+      "url": "https://www.osservatoriofamiglia.it/categoria/8/9",
+      "mode": "editorial",
+      "kind": "",
+      "area": "Famiglia e successioni",
+      "local": false,
+      "official": false
+    },
+    {
+      "name": "Judicium",
+      "url": "https://www.judicium.it/",
+      "mode": "editorial",
+      "kind": "",
+      "area": "Processo e giustizia",
+      "local": false,
+      "official": false
+    },
+    {
+      "name": "AvvocatoAndreani · Merito",
+      "url": "https://news.avvocatoandreani.it/news-giuridiche/archivio.php?tags=giurisprudenza-di-merito",
+      "mode": "editorial",
+      "kind": "Merito",
+      "area": "",
+      "local": false,
+      "official": false
+    }
+  ]
+}

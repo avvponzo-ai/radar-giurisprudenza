@@ -1,0 +1,76 @@
+name: LexRadar Civile - aggiornamento e pubblicazione
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: lexradar-civile
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python update.py ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+      - run: python -m unittest test_update.py
+      - name: Persist archive
+        run: |
+          git config user.name 'lexradar-bot'
+          git config user.email 'lexradar-bot@users.noreply.github.com'
+          git add site/radar.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Aggiornamento radar civile'
+            git push
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  verify:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Verify published freshness and coverage
+        env:
+          PAGE_URL: ${{ needs.deploy.outputs.page_url }}
+        run: python verify.py
+      - name: Notify independent monitor after successful fresh collection
+        env:
+          HEALTHCHECKS_URL: ${{ secrets.HEALTHCHECKS_URL }}
+        run: |
+          python - <<'PYCODE'
+          import os, json, datetime as dt, urllib.request
+          from pathlib import Path
+          url = os.environ.get('HEALTHCHECKS_URL', '')
+          data = json.loads(Path('site/radar.json').read_text())
+          stamp = data.get('last_complete')
+          if url and stamp and dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(stamp) < dt.timedelta(hours=2):
+              if not url.startswith('https://hc-ping.com/'):
+                  raise ValueError('Invalid monitoring URL')
+              with urllib.request.urlopen(urllib.request.Request(url, data=b'OK', method='POST'), timeout=20) as response:
+                  if response.status != 200: raise RuntimeError('Monitor rejected signal')
+          PYCODE
