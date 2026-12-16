@@ -1,8 +1,38 @@
 {
   "schema": 1,
-  "last_attempt": "2026-12-16T05:56:58.695011+00:00",
-  "last_success": "2026-12-16T05:56:58.695011+00:00",
+  "last_attempt": "2026-12-16T17:14:07.897917+00:00",
+  "last_success": "2026-12-16T17:14:07.897917+00:00",
   "items": [
+    {
+      "id": "df4a77e7ab63bedbb704",
+      "kind": "Merito",
+      "area": "Societario e crisi",
+      "title": "Trib. Santa Maria Capua Vetere, 10 novembre 2026, Est. Mercurio LIQUIDAZIONE CONTROLLATA – Accertamento del passivo – Contratto di finanziamento…",
+      "ref": "Estremi da verificare nella fonte",
+      "summary": "",
+      "source": "Diritto della Crisi",
+      "url": "https://dirittodellacrisi.it/articolo/trib-santa-maria-capua-vetere-10-novembre-2026-est-mercurio",
+      "status": "Segnalazione da verificare",
+      "decision_date": null,
+      "published": null,
+      "first_seen": "2026-12-16T17:14:07.897917+00:00",
+      "local": false
+    },
+    {
+      "id": "217bc9fd847e4681c964",
+      "kind": "Legittimità",
+      "area": "Famiglia e successioni",
+      "title": "Permesso di soggiorno per motivi familiari e matrimonio di comodo - Cass. Civ., Sez. I, ord. 11 dicembre 2026 n. 31620",
+      "ref": "Estremi da verificare nella fonte",
+      "summary": "",
+      "source": "Osservatorio nazionale diritto di famiglia",
+      "url": "https://www.osservatoriofamiglia.it/contenuti/17524502/permesso-di-soggiorno-motivi-familiari-e-matrimonio-di-comod.html",
+      "status": "Segnalazione da verificare",
+      "decision_date": "2026-12-11",
+      "published": null,
+      "first_seen": "2026-12-16T17:14:07.897917+00:00",
+      "local": false
+    },
     {
       "id": "891e962ef3bc3389c92b",
       "kind": "Merito",
