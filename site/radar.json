@@ -1,8 +1,38 @@
 {
   "schema": 1,
-  "last_attempt": "2026-12-15T10:04:58.927276+00:00",
-  "last_success": "2026-12-15T10:04:58.927276+00:00",
+  "last_attempt": "2026-12-16T05:56:58.695011+00:00",
+  "last_success": "2026-12-16T05:56:58.695011+00:00",
   "items": [
+    {
+      "id": "891e962ef3bc3389c92b",
+      "kind": "Merito",
+      "area": "Bancario",
+      "title": "Patti parasociali e clausole statutarie",
+      "ref": "Estremi da verificare nella fonte",
+      "summary": "",
+      "source": "Diritto Bancario",
+      "url": "https://www.dirittobancario.it/cat/giurisprudenza/societa-giurisprudenza/patti-parasociali-e-clausole-statutarie/",
+      "status": "Segnalazione da verificare",
+      "decision_date": null,
+      "published": null,
+      "first_seen": "2026-12-16T05:56:58.695011+00:00",
+      "local": false
+    },
+    {
+      "id": "0975735cd2b3a1dfde3e",
+      "kind": "Legittimità",
+      "area": "Civile generale",
+      "title": "Domanda proposta con la comparsa di costituzione da un convenuto contro un altro convenuto - Domanda riconvenzionale - Riconducibilità - Sussiste…",
+      "ref": "Sentenza n. 31849 del 14/12/2026 · Cassazione · Sezioni Unite",
+      "summary": "",
+      "source": "Cassazione · Sezioni Unite",
+      "url": "https://www.cortedicassazione.it/it/civile_dettaglio.page?contentId=SZC54245",
+      "status": "Segnalazione da verificare",
+      "decision_date": "2026-12-14",
+      "published": "2026-12-15",
+      "first_seen": "2026-12-16T05:56:58.695011+00:00",
+      "local": false
+    },
     {
       "id": "358a027dacc97988e0f8",
       "kind": "Merito",
@@ -848,7 +878,7 @@
     {
       "name": "Cassazione · Sezioni Unite",
       "status": "OK",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Cassazione · Prima sezione",
@@ -893,7 +923,7 @@
     {
       "name": "Diritto Bancario",
       "status": "OK",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Osservatorio nazionale diritto di famiglia",
@@ -1078,6 +1108,6 @@
   "last_coverage": {
     "successful": 10,
     "total": 13,
-    "new": 0
+    "new": 2
   }
 }
