@@ -1,8 +1,23 @@
 {
   "schema": 1,
-  "last_attempt": "2026-12-17T05:51:48.445383+00:00",
-  "last_success": "2026-12-17T05:51:48.445383+00:00",
+  "last_attempt": "2026-12-17T13:03:39.092671+00:00",
+  "last_success": "2026-12-17T13:03:39.092671+00:00",
   "items": [
+    {
+      "id": "568d4e22247be8756fd1",
+      "kind": "Merito",
+      "area": "Famiglia e successioni",
+      "title": "Il Curatore Speciale del minore non è legittimato a promuovere procedimenti di protezione nei confronti dei genitori - Trib. Genova, Vol. – G. T.…",
+      "ref": "Estremi da verificare nella fonte",
+      "summary": "",
+      "source": "Osservatorio nazionale diritto di famiglia",
+      "url": "https://www.osservatoriofamiglia.it/contenuti/17524508/il-curatore-speciale-del-minore-non-e-legittimato-promuovere.html",
+      "status": "Segnalazione da verificare",
+      "decision_date": "2026-12-04",
+      "published": null,
+      "first_seen": "2026-12-17T13:03:39.092671+00:00",
+      "local": false
+    },
     {
       "id": "df4a77e7ab63bedbb704",
       "kind": "Merito",
@@ -962,8 +977,8 @@
     },
     {
       "name": "Judicium",
-      "status": "OK",
-      "count": 2
+      "status": "Non raggiungibile: ConnectTimeout",
+      "count": 0
     },
     {
       "name": "AvvocatoAndreani · Merito",
@@ -1136,8 +1151,8 @@
     }
   ],
   "last_coverage": {
-    "successful": 10,
+    "successful": 9,
     "total": 13,
-    "new": 0
+    "new": 1
   }
 }
