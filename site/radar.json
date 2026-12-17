@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "last_attempt": "2026-12-16T17:14:07.897917+00:00",
-  "last_success": "2026-12-16T17:14:07.897917+00:00",
+  "last_attempt": "2026-12-17T00:04:55.538187+00:00",
+  "last_success": "2026-12-17T00:04:55.538187+00:00",
   "items": [
     {
       "id": "df4a77e7ab63bedbb704",
@@ -1138,6 +1138,6 @@
   "last_coverage": {
     "successful": 10,
     "total": 13,
-    "new": 2
+    "new": 0
   }
 }
