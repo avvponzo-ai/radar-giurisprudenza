@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "last_attempt": "2026-12-18T05:22:26.149752+00:00",
-  "last_success": "2026-12-18T05:22:26.149752+00:00",
+  "last_attempt": "2026-12-18T12:44:26.669203+00:00",
+  "last_success": "2026-12-18T12:44:26.669203+00:00",
   "items": [
     {
       "id": "568d4e22247be8756fd1",
@@ -968,7 +968,7 @@
     {
       "name": "Diritto Bancario",
       "status": "OK",
-      "count": 2
+      "count": 1
     },
     {
       "name": "Osservatorio nazionale diritto di famiglia",
