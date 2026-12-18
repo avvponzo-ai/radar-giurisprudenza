@@ -1,8 +1,23 @@
 {
   "schema": 1,
-  "last_attempt": "2026-12-18T12:44:26.669203+00:00",
-  "last_success": "2026-12-18T12:44:26.669203+00:00",
+  "last_attempt": "2026-12-18T21:58:45.089325+00:00",
+  "last_success": "2026-12-18T21:58:45.089325+00:00",
   "items": [
+    {
+      "id": "2d850c68a4de678179e1",
+      "kind": "Legittimità",
+      "area": "Esecuzioni",
+      "title": "Decreto ingiuntivo nei confronti del fallito per conseguire un titolo esecutivo contro il terzo datore di ipoteca. Cassazione civile, sez. I, 10…",
+      "ref": "Estremi da verificare nella fonte",
+      "summary": "",
+      "source": "IL CASO.it",
+      "url": "https://ilcaso.it/sentenze/ultime/36108?Decreto-ingiuntivo-nei-confronti-del-fallito-per-conseguire-un-titolo-esecutivo-contro-il-terzo-datore-di-ipoteca",
+      "status": "Segnalazione da verificare",
+      "decision_date": "2026-11-10",
+      "published": null,
+      "first_seen": "2026-12-18T21:58:45.089325+00:00",
+      "local": false
+    },
     {
       "id": "568d4e22247be8756fd1",
       "kind": "Merito",
@@ -957,18 +972,18 @@
     },
     {
       "name": "IL CASO.it",
-      "status": "Nessun link riconosciuto; controllare selettore",
-      "count": 0
+      "status": "OK",
+      "count": 1
     },
     {
       "name": "Diritto della Crisi",
       "status": "OK",
-      "count": 5
+      "count": 1
     },
     {
       "name": "Diritto Bancario",
-      "status": "OK",
-      "count": 1
+      "status": "Nessun link riconosciuto; controllare selettore",
+      "count": 0
     },
     {
       "name": "Osservatorio nazionale diritto di famiglia",
@@ -1153,6 +1168,6 @@
   "last_coverage": {
     "successful": 10,
     "total": 13,
-    "new": 0
+    "new": 1
   }
 }
