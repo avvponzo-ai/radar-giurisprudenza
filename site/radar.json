@@ -1,8 +1,23 @@
 {
   "schema": 1,
-  "last_attempt": "2026-12-24T06:03:41.490583+00:00",
-  "last_success": "2026-12-24T06:03:41.490583+00:00",
+  "last_attempt": "2026-12-24T13:52:44.700480+00:00",
+  "last_success": "2026-12-24T13:52:44.700480+00:00",
   "items": [
+    {
+      "id": "ba420ed1065ae3facb30",
+      "kind": "Legittimità",
+      "area": "Processo e giustizia",
+      "title": "L’IA, dall’ipotesi di Riemann alla sostituzione del giudice. A proposito dell’ordinanza interlocutoria della Suprema Corte n. 27957 del 2026 e de…",
+      "ref": "Estremi da verificare nella fonte",
+      "summary": "",
+      "source": "Judicium",
+      "url": "https://www.judicium.it/lia-dallipotesi-di-riemann-alla-sostituzione-del-giudice-a-proposito-dellordinanza-interlocutoria-della-suprema-corte-n-27957-del-2026-e-dellinevitabile-ruolo-d/",
+      "status": "Segnalazione da verificare",
+      "decision_date": null,
+      "published": null,
+      "first_seen": "2026-12-24T13:52:44.700480+00:00",
+      "local": false
+    },
     {
       "id": "166ca90d8b0df9dbe65a",
       "kind": "Legittimità",
@@ -1083,7 +1098,7 @@
     {
       "name": "Judicium",
       "status": "OK",
-      "count": 2
+      "count": 3
     },
     {
       "name": "AvvocatoAndreani · Merito",
@@ -1258,6 +1273,6 @@
   "last_coverage": {
     "successful": 9,
     "total": 13,
-    "new": 2
+    "new": 1
   }
 }
