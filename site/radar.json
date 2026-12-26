@@ -1,8 +1,23 @@
 {
   "schema": 1,
-  "last_attempt": "2026-12-25T22:54:38.403477+00:00",
-  "last_success": "2026-12-25T22:54:38.403477+00:00",
+  "last_attempt": "2026-12-26T05:52:44.141311+00:00",
+  "last_success": "2026-12-26T05:52:44.141311+00:00",
   "items": [
+    {
+      "id": "2d31a5471399d52ca7a2",
+      "kind": "Legittimità",
+      "area": "Processo e giustizia",
+      "title": "Ricorso per cassazione: improcedibile se la copia informatica della sentenza è priva dell'attestazione di conformità. Cassazione civile, sez. I,…",
+      "ref": "Estremi da verificare nella fonte",
+      "summary": "",
+      "source": "IL CASO.it",
+      "url": "https://ilcaso.it/sentenze/ultime/36208?Ricorso-per-cassazione%3A-improcedibile-se-la-copia-informatica-della-sentenza-%C3%A8-priva-dell%27attestazione-di-conformit%C3%A0",
+      "status": "Segnalazione da verificare",
+      "decision_date": "2026-11-19",
+      "published": null,
+      "first_seen": "2026-12-26T05:52:44.141311+00:00",
+      "local": false
+    },
     {
       "id": "bb67952de7cfc7e78b93",
       "kind": "Legittimità",
@@ -1093,7 +1108,7 @@
     {
       "name": "IL CASO.it",
       "status": "OK",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Diritto della Crisi",
@@ -1112,8 +1127,8 @@
     },
     {
       "name": "Judicium",
-      "status": "OK",
-      "count": 3
+      "status": "Non raggiungibile: ConnectTimeout",
+      "count": 0
     },
     {
       "name": "AvvocatoAndreani · Merito",
@@ -1286,8 +1301,8 @@
     }
   ],
   "last_coverage": {
-    "successful": 9,
+    "successful": 8,
     "total": 13,
-    "new": 0
+    "new": 1
   }
 }
