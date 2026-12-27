@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "last_attempt": "2026-12-26T21:49:55.876011+00:00",
-  "last_success": "2026-12-26T21:49:55.876011+00:00",
+  "last_attempt": "2026-12-27T05:45:08.363833+00:00",
+  "last_success": "2026-12-27T05:45:08.363833+00:00",
   "items": [
     {
       "id": "2d31a5471399d52ca7a2",
@@ -1127,8 +1127,8 @@
     },
     {
       "name": "Judicium",
-      "status": "Non raggiungibile: ConnectTimeout",
-      "count": 0
+      "status": "OK",
+      "count": 3
     },
     {
       "name": "AvvocatoAndreani · Merito",
@@ -1301,7 +1301,7 @@
     }
   ],
   "last_coverage": {
-    "successful": 8,
+    "successful": 9,
     "total": 13,
     "new": 0
   }
