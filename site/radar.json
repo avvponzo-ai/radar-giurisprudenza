@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "last_attempt": "2026-12-27T22:16:19.572190+00:00",
-  "last_success": "2026-12-27T22:16:19.572190+00:00",
+  "last_attempt": "2026-12-28T06:31:26.776869+00:00",
+  "last_success": "2026-12-28T06:31:26.776869+00:00",
   "items": [
     {
       "id": "2d31a5471399d52ca7a2",
@@ -1108,7 +1108,7 @@
     {
       "name": "IL CASO.it",
       "status": "OK",
-      "count": 3
+      "count": 2
     },
     {
       "name": "Diritto della Crisi",
