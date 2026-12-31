@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "last_attempt": "2026-12-30T23:36:32.557868+00:00",
-  "last_success": "2026-12-30T23:36:32.557868+00:00",
+  "last_attempt": "2026-12-31T06:21:00.901753+00:00",
+  "last_success": "2026-12-31T06:21:00.901753+00:00",
   "items": [
     {
       "id": "2d31a5471399d52ca7a2",
@@ -1078,22 +1078,22 @@
     {
       "name": "Cassazione · Prima sezione",
       "status": "OK",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Cassazione · Seconda sezione",
       "status": "OK",
-      "count": 3
+      "count": 2
     },
     {
       "name": "Cassazione · Terza sezione",
       "status": "OK",
-      "count": 4
+      "count": 3
     },
     {
       "name": "Cassazione · Lavoro",
       "status": "OK",
-      "count": 4
+      "count": 2
     },
     {
       "name": "Giurisprudenza delle imprese",
